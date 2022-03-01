@@ -1,0 +1,9 @@
+LinkSDK is a rapid development tool based on Hisilicon platform, which is committed to reducing the development threshold of embedded audio and video products, shortening the product research and development cycle, enhancing product scalability and flexibility, and improving product stability.  The Design of LinkSDK is inspired by Gstreamer, as long as you connect modules one by one according to the business process and configure a few parameters for each module.  Even software personnel without embedded development experience, or even web front-end developers, can use LinkSDK to develop mature audio and video products.  
+ 
+LinkSDK unites the interfaces of various chip solutions of Hisilicon. With LinkSDK, you can switch a set of code seamlessly in different solutions.  In addition to the package of the basic functions of Haisi, it also includes the docking of common drivers, as well as streaming media transmission, multi-format recording, multi-screen guidance, image tuning, special effects overlay, audio processing, AI framework, UI framework, etc.  
+ 
+LinkSDK can be used for free in all products of LinkPi brand without additional licensing fees (except third-party library, such as NDI), including evaluation board, core board, encoder products, etc.  
+ 
+LinkSDK online documentation: https://gitee.com/LinkPi/LinkLib/wikis/pages  
+ 
+Of course, LinkSDK is not mandatory for engineers who are very familiar with Hisilicon solution development. LinkPi products can be perfectly compatible with Hisilicon official kernel, Uboot, SDK and other native development environment.  In addition to referring to the content of [Solution Introduction -> Audio and Video Resource Distribution], developers can also use LinkSDK to quickly build product prototypes, and then write and modify their own programs by comparing the /proc/uMAP debugging information interface.  
