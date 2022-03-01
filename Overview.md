@@ -1,0 +1,4 @@
+This article applies to all the evaluation boards of LinkPi brand, which currently includes several products of 3531DV200, 3531DV100, 3521DV100, 3520DV400 and 3519AV100 series.  It can help users quickly get familiar with how to use LinkSDK for product development.  
+While trying these routines, it is recommended that you read the LinkSDK Online Documentation to understand the functions and parameters of each module in the code.  
+Try all the sample programs in catalog order, starting with "VIO".  
+With these routines, you now have the ability to develop products using LinkSDK, modify or refactor your own products by referring to the Encoder project.  
